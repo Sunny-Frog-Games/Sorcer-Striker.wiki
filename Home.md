@@ -9,4 +9,4 @@ Hugo .. <br/> Nuria .. <br/> Albert .. <br/> Pau .. <br/> Maria Perarnau - Maria
 - The index of sections (right bar does not count).<br/>
 ***
 - Team photo.<br/><br/>
-[Page 2](https://github.com/HugoUPC/Sorcer-Striker-Sunny-Frog-Games/wiki/Page-2)
+[Game Analysis](https://github.com/HugoUPC/Sorcer-Striker-Sunny-Frog-Games/wiki/Page-2)
