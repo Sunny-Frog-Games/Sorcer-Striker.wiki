@@ -2,9 +2,9 @@ Welcome to the Sorcer-Striker-Sunny-Frog-Games wiki! <br/><br/>
 - Game title and a short description with a screenshot. <br/>
 ## Sorcer Striker <br/>
 description... <br/><br/>
-![Foto pa probar](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fshmups%2Fcomments%2Fokvy8c%2Fm2_sorcer_striker_on_hk_psn%2F&psig=AOvVaw2Wg1kl5ZgVjs_s1uePotnf&ust=1676969378160000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCOi5n_vbo_0CFQAAAAAdAAAAABAJ) <br/>
+![Foto pa probar] (https://external-preview.redd.it/8WmgocwCNoYMdxQudcVS8hRwgGXgeL8EHkX1Kvv_UL0.jpg?auto=webp&s=464a99ed4f5b2b09f0116ff689652e6c21081596) <br/>
 - The students involved (names and GitHub accounts) and their responsibilities.<br/>
-Hugo .. <br/> Nuria .. <br/> Albert .. <br/> Pau .. <br/> Maria .. <br/>
+Hugo .. <br/> Nuria .. <br/> Albert .. <br/> Pau .. <br/> Maria Perarnau - MariaSora <br/>
 ### Index
 - The index of sections (right bar does not count).<br/>
 ***
