@@ -1,4 +1,3 @@
-# ZZZ
 
 Art (25%): <br/>
 - Mood analysis: analysis of the game art mood (humoristic, sci-fi, …) along with concept art.<br/>
