@@ -4,11 +4,11 @@ UI (15%):
 - HUD Analysis: each area of the in-game UI explained.<br/>
 - Spritesheet of all the UI elements: typos, buttons, bars, icons, etc.<br/><br/>
 
-#Workflow of menus
+# Workflow of menus
 
-#HUD Analysis
+# HUD Analysis
 
-#UI spritesheet
+# UI spritesheet
 
 
 [Audio](https://github.com/HugoUPC/Sorcer-Striker-Sunny-Frog-Games/wiki/Audio)
